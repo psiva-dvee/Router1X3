@@ -1,0 +1,20 @@
+# ModelSim work libraries
+work/
+
+# ModelSim generated files
+*.wlf
+*.qdb
+*.qpg
+*.qtl
+*.cr.mti
+*.mpf
+
+# ModelSim metadata
+_info
+_vmake
+
+# VS Code settings
+.vscode/
+
+# Log files
+*.log
